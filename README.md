@@ -1,6 +1,6 @@
 # CWT-CYPRUS 🚀
 
-**Cyber Web Task - CYPRUS Autonomous System**  
+**Code with Taha - CYPRUS Autonomous System**  
 *Cyber Yielding Purpose-driven Reasoning & Utils*
 
 [![Python Version](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
@@ -370,7 +370,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## 👨‍💻 Author
 
-**CWT (Cyber Web Task)**  
+**CWT (Code with Taha)**  
 GitHub: [@cwttaha347](https://github.com/cwttaha347)
 
 ---
